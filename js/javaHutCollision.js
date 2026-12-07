@@ -12,6 +12,7 @@ function javaHutCollision(){
     changeDialogText(player, textEditor, "../games/JavaProjects/TextEditor.jar", "https://github.com/sunnyandkate/TextEditor", true, "textEditor");
     changeDialogText(player, inventory, "https://projects.maharaniwebsites.com/game-inventory-explorer", "https://github.com/sunnyandkate/game-inventory-explorer", true, "inventory");
     changeDialogText(player, present, "https://projects.maharaniwebsites.com/halloween-birthday-calendar", "https://github.com/sunnyandkate/calendar", true, "present");
+    changeDialogText(player, detectiveGame, "https://projects.maharaniwebsites.com/catdetective", "https://github.com/sunnyandkate/cat-detective-api", true, "detectiveGame");
     changeDialogText(player, javaCertificate, "javaCertificate.html", "#", false, "javaCertificate");
     checkInfoStandCollision(player, javaHutGuide);
 }
@@ -25,6 +26,7 @@ canvas.addEventListener("click", function(e){
     enterJavaProjectByClicking(clickX, clickY, textEditor, "see", "download the jar file", "../games/JavaProjects/TextEditor.jar", "https://github.com/sunnyandkate/TextEditor"); 
     enterJavaProjectByClicking(clickX, clickY, inventory, "see", "visit the website", "https://projects.maharaniwebsites.com/game-inventory-explorer", "https://github.com/sunnyandkate/game-inventory-explorer");
     enterJavaProjectByClicking(clickX, clickY, present, "open", "visit the Wesite", "https://projects.maharaniwebsites.com/halloween-birthday-calendar", "https://github.com/sunnyandkate/calendar");
+    enterJavaProjectByClicking(clickX, clickY, detectiveGame, "open", "visit the Wesite", "https://projects.maharaniwebsites.com/cat-detective-api", "https://github.com/sunnyandkate/cat-detective-api");
     showJavaCertificateByClicking(clickX, clickY, javaCertificate);   
     enterInfoStandByClicking(clickX, clickY, javaHutGuide);
     enterMusicToggleButtonByClicking(clickX, clickY, musicToggleButton);
@@ -91,7 +93,7 @@ function changeDialogText(player, object, page, sourceCode, value, dialogText){
                     dialogBox.style.display = "none";
                 };      
                 break;
-             case "inventory":
+            case "inventory":
                 selectedProject = page;
                 selectedSourceCode = sourceCode;
                 ctaText = "visit the website";
@@ -116,8 +118,26 @@ function changeDialogText(player, object, page, sourceCode, value, dialogText){
                 dialogContent.innerHTML = "<strong>Birthday Countdown:</strong>  Do you want open the Present?";
                 dialogButtons.style.display = "flex";
                
-                nextPlayerX = inventory.x;
-                nextPlayerY = inventory.y + inventory.height ;
+                nextPlayerX = present.x;
+                nextPlayerY = present.y + present.height ;
+ 
+                goInsideBtn.onclick = function(){                    
+                    openProjectModal();
+                };
+                stayOutsideBtn.onclick = function(){
+                    player.y += 10;
+                    dialogBox.style.display = "none";
+                };      
+                break;
+            case "detectiveGame":
+                selectedProject = page;
+                selectedSourceCode = sourceCode;
+                ctaText = "visit the website";
+                dialogContent.innerHTML = "<strong>Cat Detective - The Case Files:</strong>  Do you want open the Present?";
+                dialogButtons.style.display = "flex";
+               
+                nextPlayerX = detectiveGame.x;
+                nextPlayerY = detectiveGame.y + detectiveGame.height ;
  
                 goInsideBtn.onclick = function(){                    
                     openProjectModal();

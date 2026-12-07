@@ -5,6 +5,7 @@ const calculatorImg = new Image();
 const textEditorImg = new Image();
 const inventoryImg = new Image();
 const presentImg = new Image();
+const detectiveGameImg = new Image();
 const javaCertificateImg = new Image();
 const musicToggleButtonImg = new Image();
 const plantImg = new Image();
@@ -16,6 +17,7 @@ calculatorImg.src = "images/calculatorImg.png";
 textEditorImg.src = "images/textEditorImg.png";
 inventoryImg.src = "images/inventoryImg.png";
 presentImg.src = "images/present.png";
+detectiveGameImg.src = "images/detectiveGameImg.png";
 javaCertificateImg.src = "images/javaCertificateImg.png";
 musicToggleButtonImg.src = "images/musicToggleButtonImg.png";
 plantImg.src = "images/plant.png";
@@ -62,6 +64,13 @@ const present = {
     width: tileSize,
     height: tileSize
 }
+const detectiveGame = {
+    name: "Detective Game",
+    x: 4.5 * tileSize,
+    y: tileSize,
+    width: tileSize,
+    height: tileSize
+}
 const javaCertificate = {
     name: "JavaCertificate",
     x: 12 * tileSize,
@@ -91,7 +100,7 @@ const exitDoor = {
 
 const mapGrid = [
         [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1],
-        [1, 1, 1, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 1, 1, 1],
+        [1, 1, 1, 2, 1, 1, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 1, 1, 1],
         [1, 1, 1, 2, 0, 0, 2, 0, 0, 2, 0, 0, 0, 0, 0, 2, 2, 1, 1, 1],
         [1, 1, 1, 2, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 2, 2, 1, 1, 1],
         [1, 1, 1, 2, 2, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 2, 1, 1, 1],
