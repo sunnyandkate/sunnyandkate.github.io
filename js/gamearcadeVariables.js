@@ -2,6 +2,8 @@ const arcadeBackgroundImg = new Image();
 const arcadeYogaCatImg = new Image();
 const arcadeCatDetectiveImg = new Image();
 const arcadeCatDetectiveAdventuresImg = new Image();
+const arcadeCatWizardImg = new Image();
+const arcadeMylosQuestImg = new Image();
 const musicToggleButtonImg = new Image();
 const nextProjectImg = new Image();
 const arcadeGuideImg = new Image();
@@ -13,6 +15,8 @@ arcadeBackgroundImg.src = "images/gamearcadehouse.png";
 arcadeYogaCatImg.src = "images/arcadeYogaCatImg.png";
 arcadeCatDetectiveImg.src = "images/arcadeCatDetective.png";
 arcadeCatDetectiveAdventuresImg.src = "images/arcadeCatDetective.png";
+arcadeCatWizardImg.src = "images/arcadeCatWizard.png";
+arcadeMylosQuestImg.src = "images/arcadeMylosQuest.png";
 musicToggleButtonImg.src = "images/musicToggleButtonImg.png";
 nextProjectImg.src = "images/nextProject.png";
 arcadeGuideImg.src = "images/arcadeGuide.png";
@@ -34,14 +38,28 @@ const arcadeYogaCat = {
 }
 const arcadeCatDetectiveAdventures = {
     name: "Cat Detective Adventure",
-    x: tileSize * 8, 
+    x: tileSize * 7, 
     y: tileSize * 2,
     width: tileSize,
     height: tileSize
 }
 const arcadeCatDetective = {
     name: "Cat Detective: The First Case",
-    x: tileSize * 14, 
+    x: tileSize * 9, 
+    y: tileSize * 2,
+    width: tileSize,
+    height: tileSize
+}
+const arcadeCatWizard = {
+    name: "Cat Wizard",
+    x: tileSize * 11, 
+    y: tileSize * 2,
+    width: tileSize,
+    height: tileSize
+}
+const arcadeMylosQuest = {
+    name: "Mylo's Quest",
+    x: tileSize * 13, 
     y: tileSize * 2,
     width: tileSize,
     height: tileSize
@@ -49,7 +67,7 @@ const arcadeCatDetective = {
 
 const nextProject = {
     name: "Coming Soon",
-    x: tileSize * 11, 
+    x: tileSize * 15, 
     y: tileSize * 2,
     width: tileSize,
     height: tileSize

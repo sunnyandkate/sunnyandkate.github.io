@@ -12,6 +12,8 @@ function arcadeCollision(){
     changeDialogText(player, arcadeYogaCat, "games/YogaCatAdventureGame", true, "arcadeYogaCat");
     changeDialogText(player, arcadeCatDetective, "games/CatDetective", true, "arcadeCatDetective");
     changeDialogText(player, arcadeCatDetectiveAdventures, "games/CatDetectiveAdventures", true, "arcadeCatDetectiveAdventures");
+    changeDialogText(player, arcadeCatWizard, "games/CatWizard", true, "arcadeCatWizard");
+    changeDialogText(player, arcadeMylosQuest, "games/MylosQuest", true, "arcadeMylosQuest");
     changeDialogText(player, nextProject, "#", true, "nextProject");
     checkGameInfoStandCollision(player, arcadeDesk);
     changeDialogText(player, mobileConsole, "#", false, "mobileConsole");
@@ -24,6 +26,8 @@ canvas.addEventListener("click", function(e){
     enterHouseByClicking(clickX, clickY, arcadeYogaCat, "play", "games/YogaCatAdventureGame");
     enterHouseByClicking(clickX, clickY, arcadeCatDetective, "play", "games/CatDetective");
     enterHouseByClicking(clickX, clickY, arcadeCatDetectiveAdventures, "play", "games/CatDetectiveAdventures"); 
+    enterHouseByClicking(clickX, clickY, arcadeCatWizard, "play", "games/CatWizard"); 
+    enterHouseByClicking(clickX, clickY, arcadeMylosQuest, "play", "games/MylosQuest"); 
     enterNextProjectByClicking(clickX, clickY, nextProject);
     enterInfoStandByClicking(clickX, clickY, arcadeGuide);
     enterMobileConsoleByClicking(clickX, clickY, mobileConsole);
@@ -72,6 +76,36 @@ function changeDialogText(player, object, page, value, dialogText){
                 dialogButtons.style.display = "flex";
                 nextPlayerX = arcadeCatDetectiveAdventures.x;
                 nextPlayerY = arcadeCatDetectiveAdventures.y + arcadeCatDetectiveAdventures.height;
+
+                goInsideBtn.onclick = function(){                    
+                    openGameplayModal();
+                };
+                stayOutsideBtn.onclick = function(){
+                    player.y += 10;
+                    dialogBox.style.display = "none";
+                };                  
+                break;
+            case "arcadeCatWizard":
+                selectedGame = page;
+                dialogContent.innerHTML = "<strong>Cat Wizard:</strong>  Do you want to play this game?";
+                dialogButtons.style.display = "flex";
+                nextPlayerX = arcadeCatWizard.x;
+                nextPlayerY = arcadeCatWizard.y + arcadeCatWizard.height;
+
+                goInsideBtn.onclick = function(){                    
+                    openGameplayModal();
+                };
+                stayOutsideBtn.onclick = function(){
+                    player.y += 10;
+                    dialogBox.style.display = "none";
+                };                  
+                break;
+            case "arcadeMylosQuest":
+                selectedGame = page;
+                dialogContent.innerHTML = "<strong>Mylos Quest:</strong>  Do you want to play this game?";
+                dialogButtons.style.display = "flex";
+                nextPlayerX = arcadeMylosQuest.x;
+                nextPlayerY = arcadeMylosQuest.y + arcadeMylosQuest.height;
 
                 goInsideBtn.onclick = function(){                    
                     openGameplayModal();
